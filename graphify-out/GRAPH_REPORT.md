@@ -1,16 +1,16 @@
-# Graph Report - aptitude-course  (2026-11-02)
+# Graph Report - aptitude-course  (2026-11-28)
 
 ## Corpus Check
-- 254 files · ~351,167 words
+- 256 files · ~351,382 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
-- 1091 nodes · 1169 edges · 202 communities (64 shown, 138 thin omitted)
+- 1094 nodes · 1172 edges · 204 communities (65 shown, 139 thin omitted)
 - Extraction: 100% EXTRACTED · 0% INFERRED · 0% AMBIGUOUS · INFERRED: 1 edges (avg confidence: 0.8)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `1623776c`
+- Built from commit: `14c5f400`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -126,6 +126,7 @@
 - 19-the-descent-of-inanna-the-mythic-template-for-shadow-work.md
 - 20-what-the-myth-teaches-about-green.md
 - 21-ereshkigal-the-sister-in-the-shadow.md
+- 22-the-katabasis-descent-as-spiritual-practice.md
 - 24-practicing-embodied-understanding-off-the-cushion.md
 - 01-what-is-yellow.md
 - 02-the-mood-of-yellow-freedomfree-will.md
@@ -217,6 +218,7 @@
 - 25-the-prometheus-principle-stealing-fire-from-the-gods.md
 - 01-liminal-creep.md
 - 03-energy-scaffolding.md
+- 23-the-compost-heap-death-as-fertilizer.md
 
 ## God Nodes (most connected - your core abstractions)
 1. `APTITUDE Stage Co-Authoring Brief — 2025-12-05` - 14 edges
@@ -237,7 +239,7 @@
 ## Import Cycles
 - None detected.
 
-## Communities (202 total, 138 thin omitted)
+## Communities (204 total, 139 thin omitted)
 
 ### Community 0 - "Community 0"
 Cohesion: 0.04
@@ -317,7 +319,7 @@ Nodes (5): Table of Contents, The Relationship to Free Will at Orange: Status Se
 
 ### Community 19 - "README.md"
 Cohesion: 0.13
-Nodes (7): Table of Contents, What is Green?, The Relationship to Free Will at Green: Shadow Glorifier, Green's Divine Gender: Divine Feminine—Descent and Integration, Green's Shadow: Spiritual Bypassing and Toxic Positivity, The Katabasis: Descent as Spiritual Practice, The Compost Heap: Death as Fertilizer
+Nodes (7): Table of Contents, Alternatives for Green Practice, The Rhythm of Yang and Yin, Green's Divine Gender: Divine Feminine—Descent and Integration, Green's Gift: The Shadow as Teacher, The Descent of Inanna: The Mythic Template for Shadow Work, Belonging in Practice: Help Yourself Fit In
 
 ### Community 20 - "README.md"
 Cohesion: 0.15
@@ -488,8 +490,12 @@ Cohesion: 0.50
 Nodes (4): Contents, Navigation, Source, Stage 4: BLUE
 
 ### Community 94 - "01-what-is-green.md"
-Cohesion: 0.25
-Nodes (7): Beware of Cults, and of the Other Mistake, Choose a Group, Green's Core Task: Find a Group to Practice Belonging With, The Task, Then Help Yourself Fit In, What *Bowling Alone* Noticed, What It Can Feel Like
+Cohesion: 0.50
+Nodes (3): Choose a Group, Green's Core Task: Find a Group to Practice Belonging With, What *Bowling Alone* Noticed
+
+### Community 101 - "09-alternatives-for-green-practice.md"
+Cohesion: 0.40
+Nodes (4): Beware of Cults, and of the Other Mistake, The Task, What Belonging Can Feel Like, and What to Beware Of, What It Can Feel Like
 
 ### Community 181 - "15-the-final-integration-all-stages-always-available.md"
 Cohesion: 0.33
@@ -498,7 +504,7 @@ Nodes (5): And then the laundry, The Adept as Shapeshifter, The appropriate resp
 ## Knowledge Gaps
 - **634 isolated node(s):** `convert_docs.sh script`, `schema_version`, `chapters`, `site_resources`, `stage_intros` (+629 more)
   These have ≤1 connection - possible missing edges or undocumented components.
-- **138 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+- **139 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
