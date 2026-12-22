@@ -12,6 +12,12 @@ media: []
 
 ## Becoming Nobody: The Dissolution of Spiritual Identity
 
+> I'll make believe you are who you think you are if you make believe I am who I think I am.
+>
+> ~ Ram Dass, from a 1992 talk published as "The Spacesuit" (Love Serve Remember Foundation)
+
+Ram Dass called this a conspiracy: we each hold up the other's costume. The spiritual costume is the hardest one to hand back, because people keep complimenting it.
+
 Here's Ultraviolet's greatest test: Can you let go of being "spiritual"?
 
 You've done the work. You sit 45 minutes a day. You've integrated the stages. You've cultivated presence. You know things that most people don't know. You've touched states that most people will never touch.

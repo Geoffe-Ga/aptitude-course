@@ -12,6 +12,12 @@ media: []
 
 ## The Dark Night: Ultraviolet's Inevitable Passage
 
+> Truth waits for eyes unclouded by longing.
+>
+> ~ Ram Dass, "The Paradox of Involvement vs. Non-Attachment," paraphrasing the *Tao Te Ching*, chapter 1
+
+In the Dark Night, the longing is for the good sits to come back. You don't have to stop wanting that. You only have to notice you're looking through it.
+
 At some point in Ultraviolet, you will hit what St. John of the Cross called "the dark night of the soul." This is not metaphor. This is a predictable passage for anyone who sits long enough.
 
 Here's what happens: You've had profound experiences. You've touched states of unity, bliss, clarity. You know awakening is real because you've tasted it.
