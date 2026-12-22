@@ -16,7 +16,7 @@ media: []
 >
 > ~ Jude, in Holly Black, *The Queen of Nothing* (2019), chapter 26
 
-Jude says this looking back, in a chapter where she could take control of the person she loves and doesn't. Watch for the same shape below.
+Jude says this looking back, in a chapter where she could take control of the person she loves, and chooses not to. Watch for the same shape below.
 
 Notice the structure:
 
