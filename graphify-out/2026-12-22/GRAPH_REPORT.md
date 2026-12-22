@@ -1,16 +1,16 @@
-# Graph Report - aptitude-course  (2026-11-28)
+# Graph Report - aptitude-course  (2026-12-22)
 
 ## Corpus Check
-- 256 files · ~351,382 words
+- 256 files · ~353,303 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
-- 1094 nodes · 1172 edges · 204 communities (65 shown, 139 thin omitted)
+- 1095 nodes · 1173 edges · 204 communities (65 shown, 139 thin omitted)
 - Extraction: 100% EXTRACTED · 0% INFERRED · 0% AMBIGUOUS · INFERRED: 1 edges (avg confidence: 0.8)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `14c5f400`
+- Built from commit: `9d715bdc`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -294,8 +294,8 @@ Cohesion: 0.08
 Nodes (22): Architecture & Content Structure, Co-Authoring Prompts, Common Queries, Conceptual Distinctions to Maintain, Content Source Pipeline, Converting Google Docs to Markdown, Core Principles, Database Files (Single Source of Truth) (+14 more)
 
 ### Community 13 - "Community 13"
-Cohesion: 0.09
-Nodes (23): 1. Why this exists, 2.1 Allowed, 2.2 Disallowed, 2.3 Heading levels, 2. The Markdown dialect, 3.1 Field reference, 3.2 Identity & uniqueness rules, 3.3 Stage introductions (`stage_intros[]`, schema `1.1.0`) (+15 more)
+Cohesion: 0.08
+Nodes (24): 1. Why this exists, 2.1 Allowed, 2.2 Disallowed, 2.3 Heading levels, 2.4 Opening quotes, 2. The Markdown dialect, 3.1 Field reference, 3.2 Identity & uniqueness rules (+16 more)
 
 ### Community 14 - "properties"
 Cohesion: 0.06
@@ -502,7 +502,7 @@ Cohesion: 0.33
 Nodes (5): And then the laundry, The Adept as Shapeshifter, The appropriate response, The Whole Instrument: All Stages, Always Available, Wholeness is a relationship, not a rank
 
 ## Knowledge Gaps
-- **634 isolated node(s):** `convert_docs.sh script`, `schema_version`, `chapters`, `site_resources`, `stage_intros` (+629 more)
+- **635 isolated node(s):** `convert_docs.sh script`, `schema_version`, `chapters`, `site_resources`, `stage_intros` (+630 more)
   These have ≤1 connection - possible missing edges or undocumented components.
 - **139 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
@@ -510,9 +510,9 @@ Nodes (5): And then the laundry, The Adept as Shapeshifter, The appropriate resp
 _Questions this graph is uniquely positioned to answer:_
 
 - **Why does `Content Format Specification` connect `Community 13` to `Community 8`?**
-  _High betweenness centrality (0.032) - this node is a cross-community bridge._
+  _High betweenness centrality (0.033) - this node is a cross-community bridge._
 - **What connects `convert_docs.sh script`, `schema_version`, `chapters` to the rest of the system?**
-  _634 weakly-connected nodes found - possible documentation gaps or missing edges._
+  _635 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `Community 0` be split into smaller, more focused modules?**
   _Cohesion score 0.04081632653061224 - nodes in this community are weakly interconnected._
 - **Should `Community 5` be split into smaller, more focused modules?**

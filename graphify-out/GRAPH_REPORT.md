@@ -1,16 +1,16 @@
 # Graph Report - aptitude-course  (2026-12-22)
 
 ## Corpus Check
-- 256 files · ~353,303 words
+- 258 files · ~356,982 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
-- 1095 nodes · 1173 edges · 204 communities (65 shown, 139 thin omitted)
+- 1111 nodes · 1190 edges · 203 communities (68 shown, 135 thin omitted)
 - Extraction: 100% EXTRACTED · 0% INFERRED · 0% AMBIGUOUS · INFERRED: 1 edges (avg confidence: 0.8)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `9d715bdc`
+- Built from commit: `7ffb22d1`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -183,7 +183,6 @@
 - 18-the-hierarchy-that-serves-skillful-use-of-developmental-mode.md
 - 19-the-dark-night-ultraviolets-inevitable-passage.md
 - 20-what-450-hours-of-meditation-produces-a-developmental-milest.md
-- 21-the-void-practice-advanced-meditation-techniques-for-ultravi.md
 - 01-what-is-clear-light.md
 - 05-the-vibe-wavelength-of-blue-express-feel.md
 - 04-the-relationship-to-free-will-at-clear-light-adept.md
@@ -239,7 +238,7 @@
 ## Import Cycles
 - None detected.
 
-## Communities (204 total, 139 thin omitted)
+## Communities (203 total, 135 thin omitted)
 
 ### Community 0 - "Community 0"
 Cohesion: 0.04
@@ -318,8 +317,8 @@ Cohesion: 0.18
 Nodes (5): Table of Contents, The Relationship to Free Will at Orange: Status Seeker, Why Exercise Does So Much for Understanding, Orange's Divine Gender: Divine Masculine—Achievement and Curiosity, Practicing Understanding Off the Cushion
 
 ### Community 19 - "README.md"
-Cohesion: 0.13
-Nodes (7): Table of Contents, Alternatives for Green Practice, The Rhythm of Yang and Yin, Green's Divine Gender: Divine Feminine—Descent and Integration, Green's Gift: The Shadow as Teacher, The Descent of Inanna: The Mythic Template for Shadow Work, Belonging in Practice: Help Yourself Fit In
+Cohesion: 0.11
+Nodes (9): Table of Contents, The Mood of Green: Understanding—Embodied Understanding, The Practice of Green: Shadow Work Ritual, Alternatives for Green Practice, Why Active Recovery is Essential for Shadow Work, Green's Divine Gender: Divine Feminine—Descent and Integration, Three Shadow Integration Stories, The Pattern: From Shadow to Gift (+1 more)
 
 ### Community 20 - "README.md"
 Cohesion: 0.15
@@ -330,8 +329,8 @@ Cohesion: 0.18
 Nodes (5): Table of Contents, The Journaling Prompts of Teal, Advanced Dog Walkin': Sensory Gating Practice, Beginner's Mind: The Koan of Not-Knowing, Journaling Prompt Expansion: Deepening Your Reflections
 
 ### Community 22 - "README.md"
-Cohesion: 0.18
-Nodes (5): Table of Contents, What is Ultraviolet?, The Default Habit of Ultraviolet: Food Choices, Ultraviolet's Divine Gender: Divine Hermaphrodite—Precision Married to Receptivity, Ultraviolet's Gift: The Recognition of Developmental Complexity
+Cohesion: 0.15
+Nodes (6): Table of Contents, What is Ultraviolet?, The Default Habit of Ultraviolet: Food Choices, Ultraviolet's Gift: The Recognition of Developmental Complexity, Becoming Nobody: The Dissolution of Spiritual Identity, The Void Practice: Another Way In at Ultraviolet
 
 ### Community 23 - "APTITUDE Course - Comprehensive Statistics"
 Cohesion: 0.18
@@ -493,26 +492,38 @@ Nodes (4): Contents, Navigation, Source, Stage 4: BLUE
 Cohesion: 0.50
 Nodes (3): Choose a Group, Green's Core Task: Find a Group to Practice Belonging With, What *Bowling Alone* Noticed
 
+### Community 95 - "02-the-mood-of-green-understandingembodied-understanding.md"
+Cohesion: 0.29
+Nodes (6): Ask the Managers First, Internal Family Systems: Another Way In at Green, The Family Inside, The Practice (30 Minutes), When Not to Do This Alone, Why It Belongs at Green
+
+### Community 98 - "06-the-practice-of-green-shadow-work-ritual.md"
+Cohesion: 0.40
+Nodes (4): The Medicine, Toxic Positivity: The Same Move, Aimed at Someone Else, Ultraviolet's Shadow: Spiritual Bypassing, What It Looks Like
+
 ### Community 101 - "09-alternatives-for-green-practice.md"
 Cohesion: 0.40
 Nodes (4): Beware of Cults, and of the Other Mistake, The Task, What Belonging Can Feel Like, and What to Beware Of, What It Can Feel Like
+
+### Community 108 - "19-the-descent-of-inanna-the-mythic-template-for-shadow-work.md"
+Cohesion: 0.33
+Nodes (5): Green's Shadow: Shadow Glorification, The Team Sport in Green's Clothes, The Way Through Is Harmony, When Effort Becomes the Enemy, When Only the Outsider May Speak
 
 ### Community 181 - "15-the-final-integration-all-stages-always-available.md"
 Cohesion: 0.33
 Nodes (5): And then the laundry, The Adept as Shapeshifter, The appropriate response, The Whole Instrument: All Stages, Always Available, Wholeness is a relationship, not a rank
 
 ## Knowledge Gaps
-- **635 isolated node(s):** `convert_docs.sh script`, `schema_version`, `chapters`, `site_resources`, `stage_intros` (+630 more)
+- **646 isolated node(s):** `convert_docs.sh script`, `schema_version`, `chapters`, `site_resources`, `stage_intros` (+641 more)
   These have ≤1 connection - possible missing edges or undocumented components.
-- **139 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+- **135 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
 - **Why does `Content Format Specification` connect `Community 13` to `Community 8`?**
-  _High betweenness centrality (0.033) - this node is a cross-community bridge._
+  _High betweenness centrality (0.027) - this node is a cross-community bridge._
 - **What connects `convert_docs.sh script`, `schema_version`, `chapters` to the rest of the system?**
-  _635 weakly-connected nodes found - possible documentation gaps or missing edges._
+  _646 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `Community 0` be split into smaller, more focused modules?**
   _Cohesion score 0.04081632653061224 - nodes in this community are weakly interconnected._
 - **Should `Community 5` be split into smaller, more focused modules?**
