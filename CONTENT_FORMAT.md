@@ -90,6 +90,27 @@ natively (e.g. `react-native-markdown-display`) and **does not execute HTML**.
 > Note: the legacy corpus currently opens most sections at `##` with no H1.
 > Normalization (issue #18) reconciles this; this spec defines the target.
 
+### 2.4 Opening quotes
+
+A quote that opens a chapter or a section sits right after its heading:
+
+```markdown
+## The Relationship to Free Will at Beige
+
+> The quote.
+>
+> ~ Author, *Work* (year), chapter
+
+One or two sentences, in the course's voice, on why it opens this section.
+```
+
+- The source is the **last paragraph inside the blockquote** and starts with
+  `~ `. The app styles it apart from the quote.
+- Check the wording and the source before adding a quote. If someone else
+  reported it, say so ("as quoted by …"). If the author isn't known, say that.
+- Mark a cut with `…`. End a line of verse with `\`.
+- Keep quotes short: a line or two, not an excerpt.
+
 ---
 
 ## 3. Frontmatter schema
@@ -422,14 +443,15 @@ media: []
 
 # What Is Beige?
 
-About the automatic, reactionary survival mode upon which civil society is a
-thin veneer, fantasy author Patrick Rothfuss paints the following scene.
-
 > Then someone touched me on the shoulder. I jumped fully two feet into the air
 > and narrowly avoided falling on Simmon in the howling, scratching, biting
 > blur that had been my only method of defense in Tarbean.
+>
+> ~ Patrick Rothfuss, *The Name of the Wind* (2007), chapter 40
 
-— Patrick Rothfuss, *The Name of the Wind*
+Kvothe, who's telling this story, was a homeless orphan for years in the
+crime-ridden city of Tarbean. What wakes up when his friend taps him is the
+automatic, reactionary survival mode that civil society is a thin veneer over.
 
 Beige relates to the aspect of our identity that deals with making sure we have
 something to eat, we're watered, and the people around us won't slit our

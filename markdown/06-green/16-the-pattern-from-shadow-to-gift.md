@@ -12,6 +12,12 @@ media: []
 
 ## The Pattern: From Shadow to Gift
 
+> I felt that if I could control everything and everyone, then nothing could hurt me.
+>
+> ~ Jude, in Holly Black, *The Queen of Nothing* (2019), chapter 26
+
+Jude says this looking back, in a chapter where she could take control of the person she loves and doesn't. Watch for the same shape below.
+
 Notice the structure:
 
 1. **The wound creates a rule:** "This part of me is bad."
