@@ -2,7 +2,7 @@
 id: green-16
 stage: 6
 chapter: 16
-order: 19
+order: 20
 slug: the-pattern-from-shadow-to-gift
 title: "The Pattern: From Shadow to Gift"
 content_type: chapter

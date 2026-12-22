@@ -2,7 +2,7 @@
 id: green-27
 stage: 6
 chapter: 27
-order: 12
+order: 13
 slug: what-belonging-can-feel-like-and-what-to-beware-of
 title: "What Belonging Can Feel Like, and What to Beware Of"
 content_type: chapter

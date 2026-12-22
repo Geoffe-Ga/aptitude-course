@@ -2,7 +2,7 @@
 id: green-25
 stage: 6
 chapter: 25
-order: 10
+order: 11
 slug: find-a-group-to-practice-belonging
 title: "Green's Core Task: Find a Group to Practice Belonging With"
 content_type: chapter

@@ -2,7 +2,7 @@
 id: ultraviolet-15
 stage: 9
 chapter: 15
-order: 15
+order: 16
 slug: becoming-nobody-the-dissolution-of-spiritual-identity
 title: "Becoming Nobody: The Dissolution of Spiritual Identity"
 content_type: chapter
