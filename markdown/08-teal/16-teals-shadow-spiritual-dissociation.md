@@ -26,7 +26,7 @@ Connection is different. It's a *resourced* state. You're present with the exper
 
 But they can *feel* similar. Both put a little distance between you and the moment. And if you're not careful, you can mistake dissociation for spiritual progress.
 
-Teal in its shadow looks like: floating above your life, never fully landing. Using the walk to avoid feeling. Answering "how are you, really?" with something your higher self supposedly said. Spiritual bypassing dressed up as guidance.
+Teal in its shadow looks like: floating above your life, never fully landing. Using the walk to avoid feeling. Answering "how are you, really?" with something your higher self supposedly said. Spiritual bypassing dressed up as guidance. (Ultraviolet has the fuller version, where the cover story is bliss.)
 
 You see this in the person who's "so enlightened" they don't care about their relationships, their health, their responsibilities. Who's transcended attachment so thoroughly they can't actually love anyone. Who's so identified with their "higher self" that the human one stopped getting fed.
 

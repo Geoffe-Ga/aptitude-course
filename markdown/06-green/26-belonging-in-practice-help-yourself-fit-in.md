@@ -2,7 +2,7 @@
 id: green-26
 stage: 6
 chapter: 26
-order: 11
+order: 12
 slug: belonging-in-practice-help-yourself-fit-in
 title: "Belonging in Practice: Help Yourself Fit In"
 content_type: chapter

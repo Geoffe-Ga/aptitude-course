@@ -18,6 +18,8 @@
 
 [Alternatives for Green Practice](#alternatives-for-green-practice)
 
+[Internal Family Systems: Another Way In at Green](#internal-family-systems-another-way-in-at-green)
+
 [Green's Core Task: Find a Group to Practice Belonging With](#greens-core-task-find-a-group-to-practice-belonging-with)
 
 [Belonging in Practice: Help Yourself Fit In](#belonging-in-practice-help-yourself-fit-in)
@@ -38,7 +40,7 @@
 
 [The Pattern: From Shadow to Gift](#the-pattern-from-shadow-to-gift)
 
-[Green's Shadow: Spiritual Bypassing and Toxic Positivity](#greens-shadow-spiritual-bypassing-and-toxic-positivity)
+[Green's Shadow: Shadow Glorification](#greens-shadow-shadow-glorification)
 
 ["COLLABORATE (Feel)"—Full 6-Phase Wavelength Breakdown](#collaborate-feel-full-6-phase-wavelength-breakdown)
 

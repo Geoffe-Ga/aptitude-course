@@ -2,7 +2,7 @@
 id: ultraviolet-19
 stage: 9
 chapter: 19
-order: 19
+order: 20
 slug: the-dark-night-ultraviolets-inevitable-passage
 title: "The Dark Night: Ultraviolet's Inevitable Passage"
 content_type: chapter

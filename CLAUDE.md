@@ -245,6 +245,11 @@ Principles 1 through 6 still hold: nothing is gated, nothing nags, no stage is h
   - Middle Way between nihilism and eternalism
   - Archetype: Adept (Whole Adept)
 
+**Green's shadow vs. Ultraviolet's** (Updated Dec 2026):
+- **Green**: shadow glorification. Valuing the dark so much that striving for the light is cast into shadow, or that only the outsider's voice counts. The way through is harmony among all the parts, which opens onto Yellow
+- **Ultraviolet**: spiritual bypassing ("I am yoked to Source, so whatever I'm experiencing must be holy") and toxic positivity, alongside spiritual superiority and nihilism
+- What others call the "mean green meme" is, in this course's reading, mostly Blue's Victim using Green's language
+
 ## Co-Authoring Prompts
 
 The `prompts/` directory contains detailed briefs for AI co-authors:
