@@ -12,7 +12,7 @@ media: []
 
 ## The Mode of the Wavelength of Beige: Inhabit (Do)
 
-![Inhabit (Do). A six-phase wave drawn as tan arrows, each phase with its overdose (OD) and medicine (Rx). Rising: OD Overcommitment, Rx Commitment. Peaking: OD Thriving, Rx Diligence. Withdrawal: OD Burnout, Rx Steadiness. Diminishing: OD Grasping, Rx Security. Bottoming Out: OD Overwhelm, Rx Ambition. Restoration: OD New Plan, Rx Next Habit.](assets/beige-mode-inhabit-do.png)
+![Inhabit (Do). A six-phase wave drawn as tan arrows, each phase with its overdose (OD) and medicine (Rx). Rising: OD Overcommitment, Rx Commitment. Peaking: OD Thriving, Rx Diligence. Withdrawal: OD Burnout, Rx Steadiness. Diminishing: OD Grasping, Rx Security. Bottoming Out: OD Overwhelm, Rx Planning. Restoration: OD New Plan, Rx Next Habit.](assets/beige-mode-inhabit-do.png)
 
 Here’s the whole Beige wave on one page. Start at the lower left and follow the arrows: up through Rising to Peaking, over the top into Withdrawal, down through Diminishing, and around the bottom into Restoration. Each box holds one kind of energy at two doses. The Rx is the dose that helps you, and the OD is the same thing when there’s too much of it.
 

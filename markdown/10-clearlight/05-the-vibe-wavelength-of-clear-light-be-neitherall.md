@@ -12,7 +12,7 @@ media: []
 
 ## The Mode of the Wavelength of Clear Light: Be (Both/Neither)
 
-![Be (Neither/All): surfing the wavelength through all phases and all stages. A grey wave drawn across six columns, one for each phase. The top half of each column lists that phase’s medicines for the first eight stages, Beige to Teal, and the bottom half lists its overdoses. For example, Rising runs from Commitment and Inspiration to Rebellion and Epiphany, and its overdoses run from Overcommitment and Grandiosity to Mischief and Delusion.](assets/clear-light-mode-be.png)
+![Be (Both/Neither): surfing the wavelength through all phases and all stages. A grey wave drawn across six columns, one for each phase. The top half of each column lists that phase’s medicines for the first eight stages, Beige to Teal, and the bottom half lists its overdoses. For example, Rising runs from Commitment and Inspiration to Rebellion and Epiphany, and its overdoses run from Overcommitment and Grandiosity to Mischief and Delusion.](assets/clear-light-mode-be.png)
 
 Almost every word you've worked with so far is on this page. Each column is a phase. The top list is its medicine and the bottom list is its overdose, and both run in course order from Beige down to Teal. Read across any row and you've got one stage's whole wave.
 

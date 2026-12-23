@@ -12,7 +12,7 @@ media: []
 
 ## The Mode of the Wavelength of Blue: Express (Feel)
 
-![Express (Feel). A six-phase wave drawn as blue arrows, each phase with its overdose (OD) and medicine (Rx). Rising: OD Voraciousness, Rx Productivity. Peaking: OD Leprosy, Rx Attunement. Withdrawal: OD Self-Medication, Rx Discernment. Diminishing: OD Rage, Rx Conviction. Bottoming Out: OD Misery, Rx Surrender. Restoration: Self-Repression and Catharsis.](assets/blue-mode-express-feel.png)
+![Express (Feel). A six-phase wave drawn as blue arrows, each phase with its overdose (OD) and medicine (Rx). Rising: OD Voraciousness, Rx Ambition. Peaking: OD Leprosy, Rx Attunement. Withdrawal: OD Self-Medication, Rx Discernment. Diminishing: OD Rage, Rx Conviction. Bottoming Out: OD Misery, Rx Surrender. Restoration: OD Self-Repression, Rx Catharsis.](assets/blue-mode-express-feel.png)
 
 Red's wave sent your will out into the world. This one sends your heart. Follow it around and you'll see a whole relationship in six boxes: you reach out, you meet, you step back to see clearly, you stand by what you feel, you stop fighting it, and you finally let it out.
 
