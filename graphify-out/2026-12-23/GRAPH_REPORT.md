@@ -1,16 +1,16 @@
 # Graph Report - aptitude-course  (2026-12-23)
 
 ## Corpus Check
-- 261 files · ~505,530 words
+- 262 files · ~508,077 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
-- 1136 nodes · 1220 edges · 205 communities (70 shown, 135 thin omitted)
+- 1138 nodes · 1222 edges · 206 communities (70 shown, 136 thin omitted)
 - Extraction: 100% EXTRACTED · 0% INFERRED · 0% AMBIGUOUS · INFERRED: 1 edges (avg confidence: 0.8)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `b8a87a49`
+- Built from commit: `49077778`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -220,6 +220,7 @@
 - 03-energy-scaffolding.md
 - 23-the-compost-heap-death-as-fertilizer.md
 - 23-teaching-as-practice-becoming-a-holder-of-space.md
+- 27-blissy-meditation-at-a-glance.md
 
 ## God Nodes (most connected - your core abstractions)
 1. `APTITUDE Stage Co-Authoring Brief — 2025-12-05` - 14 edges
@@ -240,7 +241,7 @@
 ## Import Cycles
 - None detected.
 
-## Communities (205 total, 135 thin omitted)
+## Communities (206 total, 136 thin omitted)
 
 ### Community 0 - "Community 0"
 Cohesion: 0.04
@@ -324,7 +325,7 @@ Nodes (9): Table of Contents, The Mood of Green: Understanding—Embodied Unders
 
 ### Community 20 - "README.md"
 Cohesion: 0.15
-Nodes (6): Table of Contents, What is Yellow?, Deepening the Prompts: Advanced Journaling for Yellow, Building the Daily Meditation Habit: The First 100 Days, Three Examples of Model Integration in Action, The Odyssey: Integration as Homecoming
+Nodes (6): Table of Contents, What is Yellow?, What to Track: Building Your Practice Log, Alternatives for Yellow Practice, Building the Daily Meditation Habit: The First 100 Days, Penelope's Test: Recognizing Integration
 
 ### Community 21 - "README.md"
 Cohesion: 0.18
@@ -523,9 +524,9 @@ Cohesion: 0.33
 Nodes (5): And then the laundry, The Adept as Shapeshifter, The appropriate response, The Whole Instrument: All Stages, Always Available, Wholeness is a relationship, not a rank
 
 ## Knowledge Gaps
-- **665 isolated node(s):** `convert_docs.sh script`, `schema_version`, `chapters`, `site_resources`, `stage_intros` (+660 more)
+- **666 isolated node(s):** `convert_docs.sh script`, `schema_version`, `chapters`, `site_resources`, `stage_intros` (+661 more)
   These have ≤1 connection - possible missing edges or undocumented components.
-- **135 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+- **136 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
@@ -533,7 +534,7 @@ _Questions this graph is uniquely positioned to answer:_
 - **Why does `Content Format Specification` connect `Community 13` to `Community 8`?**
   _High betweenness centrality (0.026) - this node is a cross-community bridge._
 - **What connects `convert_docs.sh script`, `schema_version`, `chapters` to the rest of the system?**
-  _665 weakly-connected nodes found - possible documentation gaps or missing edges._
+  _666 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `Community 0` be split into smaller, more focused modules?**
   _Cohesion score 0.04081632653061224 - nodes in this community are weakly interconnected._
 - **Should `Community 5` be split into smaller, more focused modules?**

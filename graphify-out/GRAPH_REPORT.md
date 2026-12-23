@@ -1,16 +1,16 @@
 # Graph Report - aptitude-course  (2026-12-23)
 
 ## Corpus Check
-- 262 files · ~508,077 words
+- 262 files · ~508,773 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
-- 1138 nodes · 1222 edges · 206 communities (70 shown, 136 thin omitted)
+- 1139 nodes · 1223 edges · 206 communities (70 shown, 136 thin omitted)
 - Extraction: 100% EXTRACTED · 0% INFERRED · 0% AMBIGUOUS · INFERRED: 1 edges (avg confidence: 0.8)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `49077778`
+- Built from commit: `5b4bb3f0`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -392,8 +392,8 @@ Cohesion: 0.25
 Nodes (7): 1. RISING, 2. PEAKING, 3. WITHDRAWAL, 4. DIMINISHING, 5. BOTTOMING OUT, 6. RESTORATION, "COLLABORATE (Feel)"—Full 6-Phase Wavelength Breakdown
 
 ### Community 37 - ""INTEGRATE (Do)"—Full 6-Phase Wavelength Breakdown"
-Cohesion: 0.25
-Nodes (7): 1. RISING, 2. PEAKING, 3. WITHDRAWAL, 4. DIMINISHING, 5. BOTTOMING OUT, 6. RESTORATION, "INTEGRATE (Do)"—Full 6-Phase Wavelength Breakdown
+Cohesion: 0.22
+Nodes (8): 1. RISING, 2. PEAKING, 3. WITHDRAWAL, 4. DIMINISHING, 5. BOTTOMING OUT, 6. RESTORATION, "INTEGRATE (Do)"—Full 6-Phase Wavelength Breakdown, Where the Poisons Got Their Names
 
 ### Community 38 - ""INTEGRATE (Feel)"—Full 6-Phase Wavelength Breakdown"
 Cohesion: 0.25
@@ -524,7 +524,7 @@ Cohesion: 0.33
 Nodes (5): And then the laundry, The Adept as Shapeshifter, The appropriate response, The Whole Instrument: All Stages, Always Available, Wholeness is a relationship, not a rank
 
 ## Knowledge Gaps
-- **666 isolated node(s):** `convert_docs.sh script`, `schema_version`, `chapters`, `site_resources`, `stage_intros` (+661 more)
+- **667 isolated node(s):** `convert_docs.sh script`, `schema_version`, `chapters`, `site_resources`, `stage_intros` (+662 more)
   These have ≤1 connection - possible missing edges or undocumented components.
 - **136 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
@@ -534,7 +534,7 @@ _Questions this graph is uniquely positioned to answer:_
 - **Why does `Content Format Specification` connect `Community 13` to `Community 8`?**
   _High betweenness centrality (0.026) - this node is a cross-community bridge._
 - **What connects `convert_docs.sh script`, `schema_version`, `chapters` to the rest of the system?**
-  _666 weakly-connected nodes found - possible documentation gaps or missing edges._
+  _667 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `Community 0` be split into smaller, more focused modules?**
   _Cohesion score 0.04081632653061224 - nodes in this community are weakly interconnected._
 - **Should `Community 5` be split into smaller, more focused modules?**

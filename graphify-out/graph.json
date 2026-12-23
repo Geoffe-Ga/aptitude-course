@@ -7712,6 +7712,17 @@
       "norm_label": "6. restoration"
     },
     {
+      "label": "Where the Poisons Got Their Names",
+      "file_type": "document",
+      "source_file": "markdown/07-yellow/21-integrate-dofull-6-phase-wavelength-breakdown.md",
+      "source_location": "L171",
+      "_origin": "ast",
+      "id": "markdown_07_yellow_21_integrate_dofull_6_phase_wavelength_breakdown_where_the_poisons_got_their_names",
+      "community": 37,
+      "community_name": "\"INTEGRATE (Do)\"\u2014Full 6-Phase Wavelength Breakdown",
+      "norm_label": "where the poisons got their names"
+    },
+    {
       "label": "22-the-odyssey-integration-as-homecoming.md",
       "file_type": "document",
       "source_file": "markdown/07-yellow/22-the-odyssey-integration-as-homecoming.md",
@@ -21285,6 +21296,17 @@
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
+      "source_file": "markdown/07-yellow/21-integrate-dofull-6-phase-wavelength-breakdown.md",
+      "source_location": "L171",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "markdown_07_yellow_21_integrate_dofull_6_phase_wavelength_breakdown_integrate_do_full_6_phase_wavelength_breakdown",
+      "target": "markdown_07_yellow_21_integrate_dofull_6_phase_wavelength_breakdown_where_the_poisons_got_their_names",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
       "source_file": "markdown/07-yellow/22-the-odyssey-integration-as-homecoming.md",
       "source_location": "L13",
       "weight": 1.0,
@@ -26069,5 +26091,5 @@
     }
   ],
   "hyperedges": [],
-  "built_at_commit": "490777785af3247a62a813462fa7b13fad9955f7"
+  "built_at_commit": "5b4bb3f0b6f57d3f192386029a07f00c2879f358"
 }
