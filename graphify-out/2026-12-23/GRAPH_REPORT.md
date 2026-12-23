@@ -1,16 +1,16 @@
-# Graph Report - aptitude-course  (2026-12-22)
+# Graph Report - aptitude-course  (2026-12-23)
 
 ## Corpus Check
-- 258 files · ~356,982 words
+- 261 files · ~505,530 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
-- 1111 nodes · 1190 edges · 203 communities (68 shown, 135 thin omitted)
+- 1136 nodes · 1220 edges · 205 communities (70 shown, 135 thin omitted)
 - Extraction: 100% EXTRACTED · 0% INFERRED · 0% AMBIGUOUS · INFERRED: 1 edges (avg confidence: 0.8)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `7ffb22d1`
+- Built from commit: `b8a87a49`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -183,6 +183,7 @@
 - 18-the-hierarchy-that-serves-skillful-use-of-developmental-mode.md
 - 19-the-dark-night-ultraviolets-inevitable-passage.md
 - 20-what-450-hours-of-meditation-produces-a-developmental-milest.md
+- Influence: Vibing in Ecstasy and Wallowing in Agony
 - 01-what-is-clear-light.md
 - 05-the-vibe-wavelength-of-blue-express-feel.md
 - 04-the-relationship-to-free-will-at-clear-light-adept.md
@@ -218,6 +219,7 @@
 - 01-liminal-creep.md
 - 03-energy-scaffolding.md
 - 23-the-compost-heap-death-as-fertilizer.md
+- 23-teaching-as-practice-becoming-a-holder-of-space.md
 
 ## God Nodes (most connected - your core abstractions)
 1. `APTITUDE Stage Co-Authoring Brief — 2025-12-05` - 14 edges
@@ -238,15 +240,15 @@
 ## Import Cycles
 - None detected.
 
-## Communities (203 total, 135 thin omitted)
+## Communities (205 total, 135 thin omitted)
 
 ### Community 0 - "Community 0"
 Cohesion: 0.04
 Nodes (33): Table of Contents, What is Red?, The Mood of Red: Self-Love and Power, The Journaling Prompts of Red, The Relationship to Free Will at Red: Dominator, The Mode of the Wavelength of Red: Express (Do), The Practice of Red: Paced Breathing, Alternatives for Red Practice (+25 more)
 
 ### Community 1 - "Community 1"
-Cohesion: 0.33
-Nodes (8): corpus_files(), first_divergence(), main(), normalize(), Extract the sequence of visible prose words, ignoring all markup.      Applied i, Human-readable description of where two word lists first differ., Return the clean-Markdown form of ``text`` (word-preserving)., visible_words()
+Cohesion: 0.25
+Nodes (8): "But I Should Be Able to Do This Myself", Influence: Raising the Vibe, Try This, Two Gold Waves, When You're Already Climbing, When You're Coming Back, Where the Lift Lands, You're in Somebody Else's Drawing
 
 ### Community 2 - "Community 2"
 Cohesion: 0.33
@@ -305,8 +307,8 @@ Cohesion: 0.11
 Nodes (9): Table of Contents, What is Purple?, The Relationship to Free Will at Purple: Pleasure Seeker, The Mode of the Wavelength of Purple: Inhabit (Feel), The Default Habit of Purple: Vitamins, Probiotics, and Water, Purple’s Shadow: Delusions of Reference and Magical Thinking, The Quieter Shadow: Capture, “Pranasynthesis”: Taking in Light When You’re Depressed (+1 more)
 
 ### Community 16 - "aptitude-stages.md"
-Cohesion: 0.17
-Nodes (23): Exception, build_manifest(), collect_chapters(), collect_site_resources(), collect_stage_intros(), main(), ManifestError, Path (+15 more)
+Cohesion: 0.11
+Nodes (31): Exception, build_manifest(), collect_chapters(), collect_site_resources(), collect_stage_intros(), main(), ManifestError, Path (+23 more)
 
 ### Community 17 - "README.md"
 Cohesion: 0.15
@@ -357,8 +359,8 @@ Cohesion: 0.22
 Nodes (8): Blue Practice (Love), Clear Light Info (Influence for Rising and Restoration), Clear Light Info (Influence, Highs and Lows), Clear Light Mode (Be, Neither/All), Clear Light Practice (Staying on the same practice despite the wave), Green Practice (Aversion Self-Care), Orange Practice (Attraction Self-Care), Red Practice (Confidence)
 
 ### Community 29 - "README.md"
-Cohesion: 0.18
-Nodes (5): Table of Contents, The Journaling Prompts of Clear Light, You Cannot Stay on the Summit, The 90-Minute Sit: The Practice of Adepts, Teaching as Practice: Becoming a Holder of Space
+Cohesion: 0.20
+Nodes (5): Table of Contents, The Mode of the Wavelength of Clear Light: Be (Both/Neither), The Archetypal Wavelength in Clear Light: Full Cycle, What Clear Light Feels Like: A Phenomenological Account, The Transmission: How Realization Spreads
 
 ### Community 30 - "$defs"
 Cohesion: 0.31
@@ -508,12 +510,20 @@ Nodes (4): Beware of Cults, and of the Other Mistake, The Task, What Belonging C
 Cohesion: 0.33
 Nodes (5): Green's Shadow: Shadow Glorification, The Team Sport in Green's Clothes, The Way Through Is Harmony, When Effort Becomes the Enemy, When Only the Outsider May Speak
 
+### Community 168 - "Influence: Vibing in Ecstasy and Wallowing in Agony"
+Cohesion: 0.29
+Nodes (7): How Much of You Has It Got?, Influence: Vibing in Ecstasy and Wallowing in Agony, The Little Waves, Try This, Vibing, Wallowing, Why This Belongs at Clear Light
+
+### Community 172 - "05-the-vibe-wavelength-of-clear-light-be-neitherall.md"
+Cohesion: 0.29
+Nodes (7): Don't Match It, Four Ways Down, Influence: Dropping the Vibe, Three Questions, Try This, Upstream, Why It's So Hard to Spot
+
 ### Community 181 - "15-the-final-integration-all-stages-always-available.md"
 Cohesion: 0.33
 Nodes (5): And then the laundry, The Adept as Shapeshifter, The appropriate response, The Whole Instrument: All Stages, Always Available, Wholeness is a relationship, not a rank
 
 ## Knowledge Gaps
-- **646 isolated node(s):** `convert_docs.sh script`, `schema_version`, `chapters`, `site_resources`, `stage_intros` (+641 more)
+- **665 isolated node(s):** `convert_docs.sh script`, `schema_version`, `chapters`, `site_resources`, `stage_intros` (+660 more)
   These have ≤1 connection - possible missing edges or undocumented components.
 - **135 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
@@ -521,9 +531,9 @@ Nodes (5): And then the laundry, The Adept as Shapeshifter, The appropriate resp
 _Questions this graph is uniquely positioned to answer:_
 
 - **Why does `Content Format Specification` connect `Community 13` to `Community 8`?**
-  _High betweenness centrality (0.027) - this node is a cross-community bridge._
+  _High betweenness centrality (0.026) - this node is a cross-community bridge._
 - **What connects `convert_docs.sh script`, `schema_version`, `chapters` to the rest of the system?**
-  _646 weakly-connected nodes found - possible documentation gaps or missing edges._
+  _665 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `Community 0` be split into smaller, more focused modules?**
   _Cohesion score 0.04081632653061224 - nodes in this community are weakly interconnected._
 - **Should `Community 5` be split into smaller, more focused modules?**
